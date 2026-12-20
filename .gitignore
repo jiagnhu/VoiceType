@@ -1,0 +1,19 @@
+# Personal runtime data & biometric voiceprint / wake-word templates (NEVER commit!)
+wakeword.dat
+voiceprint.dat
+config.ini
+VoiceType.log
+
+# Build artifacts
+VoiceType.exe
+*.res
+*.obj
+*.o
+*.pdb
+
+# Large third-party model & runtime binaries (download via download-deps.ps1)
+model/*.onnx
+model/tokens.txt
+*.dll
+*.wav
+*.tmp
